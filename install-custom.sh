@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# responsible-defi-skill - Custom Installer
+# solana-ops-skill - Custom Installer
 # Full control: choose install location, core skill handling, CLAUDE.md placement
 
 set -e
@@ -17,7 +17,7 @@ NC='\033[0m'
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SOURCE_DIR="$SCRIPT_DIR/skill"
-REPO_URL="https://github.com/SamuelOluwayomi/responsible-defi-skill"
+REPO_URL="https://github.com/SamuelOluwayomi/solana-ops-skill"
 CORE_SKILL_URL="https://github.com/solana-foundation/solana-dev-skill.git"
 
 print_banner() {
@@ -104,7 +104,7 @@ esac
 DEFI_SKILL_PATH="$SKILLS_DIR/responsible-defi"
 CORE_SKILL_PATH="$SKILLS_DIR/solana-dev"
 echo ""
-ok "responsible-defi-skill → $DEFI_SKILL_PATH"
+ok "solana-ops-skill → $DEFI_SKILL_PATH"
 ok "solana-dev-skill       → $CORE_SKILL_PATH"
 
 # ─── Step 2: Core Skill (solana-dev-skill) ──────────────────────────────────
@@ -130,7 +130,7 @@ else
         INSTALL_CORE=true
     else
         INSTALL_CORE=false
-        warn "Skipping core skill — responsible-defi-skill references it but will work standalone"
+        warn "Skipping core skill — solana-ops-skill references it but will work standalone"
     fi
 fi
 
@@ -178,7 +178,7 @@ echo -e "${WHITE}About to install:${NC}"
 echo ""
 [ "$INSTALL_CORE" = true ]   && echo -e "  ${GREEN}✓${NC} solana-dev-skill        → ${CYAN}$CORE_SKILL_PATH${NC}"
 [ "$INSTALL_CORE" = false ]  && echo -e "  ${YELLOW}–${NC} solana-dev-skill        → skipped"
-echo -e "  ${GREEN}✓${NC} responsible-defi-skill  → ${CYAN}$DEFI_SKILL_PATH${NC}"
+echo -e "  ${GREEN}✓${NC} solana-ops-skill  → ${CYAN}$DEFI_SKILL_PATH${NC}"
 [ "$INSTALL_CLAUDE" = true ] && echo -e "  ${GREEN}✓${NC} CLAUDE.md               → ${CYAN}$CLAUDE_MD_PATH${NC}"
 [ "$INSTALL_CLAUDE" = false ] && echo -e "  ${YELLOW}–${NC} CLAUDE.md               → skipped"
 echo ""
@@ -217,7 +217,7 @@ if [ "$INSTALL_CORE" = true ]; then
 fi
 
 # Install responsible-defi skill
-echo -e "${CYAN}Installing responsible-defi-skill...${NC}"
+echo -e "${CYAN}Installing solana-ops-skill...${NC}"
 
 if [ -d "$DEFI_SKILL_PATH" ]; then
     warn "Removing existing installation"
@@ -250,7 +250,7 @@ echo -e "${GREEN}╚════════════════════
 echo ""
 echo -e "${WHITE}What was installed:${NC}"
 [ "$INSTALL_CORE" = true ]   && echo -e "  ${GREEN}✓${NC} solana-dev-skill        ${CYAN}$CORE_SKILL_PATH${NC}"
-echo -e "  ${GREEN}✓${NC} responsible-defi-skill  ${CYAN}$DEFI_SKILL_PATH${NC}"
+echo -e "  ${GREEN}✓${NC} solana-ops-skill  ${CYAN}$DEFI_SKILL_PATH${NC}"
 [ "$INSTALL_CLAUDE" = true ] && echo -e "  ${GREEN}✓${NC} CLAUDE.md               ${CYAN}$CLAUDE_MD_PATH${NC}"
 echo ""
 echo -e "${CYAN}Try asking Claude:${NC}"

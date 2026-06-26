@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# responsible-defi-skill - Standard Installer
+# solana-ops-skill - Standard Installer
 # Installs with recommended defaults. For custom options, use ./install-custom.sh
 
 set -e
@@ -17,7 +17,7 @@ NC='\033[0m'
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SOURCE_DIR="$SCRIPT_DIR/skill"
-REPO_URL="https://github.com/SamuelOluwayomi/responsible-defi-skill"
+REPO_URL="https://github.com/SamuelOluwayomi/solana-ops-skill"
 CORE_SKILL_URL="https://github.com/solana-foundation/solana-dev-skill.git"
 
 # Standard defaults
@@ -56,7 +56,7 @@ print_banner() {
 }
 
 print_help() {
-    echo "responsible-defi-skill - Standard Installer"
+    echo "solana-ops-skill - Standard Installer"
     echo ""
     echo "Usage: ./install.sh [OPTIONS]"
     echo ""
@@ -99,7 +99,7 @@ print_banner
 echo -e "${WHITE}Standard Installation${NC}"
 echo ""
 echo -e "This will install:"
-echo -e "  ${BLUE}•${NC} responsible-defi-skill  → ${CYAN}$DEFI_SKILL_PATH${NC}"
+echo -e "  ${BLUE}•${NC} solana-ops-skill  → ${CYAN}$DEFI_SKILL_PATH${NC}"
 echo -e "  ${BLUE}•${NC} solana-dev-skill         → ${CYAN}$CORE_SKILL_PATH${NC}"
 echo -e "  ${BLUE}•${NC} CLAUDE.md                → ${CYAN}$CLAUDE_MD_PATH${NC}"
 echo ""
@@ -139,7 +139,7 @@ else
 fi
 
 # Install responsible-defi skill
-echo -e "${CYAN}[2/3]${NC} Installing responsible-defi-skill..."
+echo -e "${CYAN}[2/3]${NC} Installing solana-ops-skill..."
 
 if [ -d "$DEFI_SKILL_PATH" ]; then
     echo -e "  ${YELLOW}→${NC} Removing existing installation"
@@ -169,7 +169,7 @@ echo -e "${GREEN}╚════════════════════
 echo ""
 echo -e "${WHITE}Installed:${NC}"
 echo -e "  ${GREEN}✓${NC} solana-dev-skill        ${CYAN}$CORE_SKILL_PATH${NC}"
-echo -e "  ${GREEN}✓${NC} responsible-defi-skill  ${CYAN}$DEFI_SKILL_PATH${NC}"
+echo -e "  ${GREEN}✓${NC} solana-ops-skill  ${CYAN}$DEFI_SKILL_PATH${NC}"
 echo -e "  ${GREEN}✓${NC} CLAUDE.md               ${CYAN}$CLAUDE_MD_PATH${NC}"
 echo ""
 echo -e "${CYAN}Try asking Claude:${NC}"

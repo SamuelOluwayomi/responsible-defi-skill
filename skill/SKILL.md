@@ -14,7 +14,7 @@ Two sub-skills are available, each with its own modules, agent, and command.
 
 ```
 ┌────────────────────────────────────────────────────────────────────┐
-│                    solana-agent-skill                              │
+│                    solana-ops-skill                                │
 │                                                                    │
 │   Sub-Skill 1: Responsible DeFi           Sub-Skill 2: Solana Infra│
 │   ─────────────────────────────           ─────────────────────────│
